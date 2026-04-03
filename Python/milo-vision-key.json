@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "milo-vision",
+  "private_key_id": "edd21d977f689e76b9bb28460d9a1f5b3893a948",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQDAUilY5LLax2OX\nh8HaQfjMzfVluOyGmJIQTRVu7WO2lvqzE4YF0jzz33q8Z2pNTeWuK0U1XuKHeXqn\nBhf2A8QoCR/+ntc/4b311USnib/6wyz17sDtdQsqo5QKQ0F/IBDuuhGzOlvRrIUv\nKwqH+sdwMckrcV2UWURWOk/6ejXKtJeLIDarn24KXgc2ulsUv8QEoh5ExA0TAg1Y\nayVnZ+WGzErnv+iTtRZnP00vXY67/8WaVByFmtm8791ZRv1Ku+egnIqvnhC+KZUX\nECNKqHlEIJ4OLKZ2RslgW7lbddzlGIUv263i+jEeBXopGMtm+NXm6BKlBgFdcvZJ\nXGDh8ZDvAgMBAAECggEAChACc9E7fnDySAplXSsYfnbEQTdEwOIYulueJHitP+90\nXIxH9eQDJmtp+5OZn0PVIaDH9TvqtFXp0fViqY+W4tVfZC4hawk/rC4lcnKlpdQy\ndQex9nqqQ+fdJhBQy/r8h9EaffsutLDHIymoWmcHqloggXJkCBAHoE9awetFBz8G\nZtv2D+eJCN+uRHFqism5T16Xw4dyIordbwLo1qAwlPfERrwhew2AYnxcofJa3Qax\nTI2qu+2TlVZoEFUmmuzNP7XKqzeQnhAauyC7QiPHd5gVJw+qppFM7fmwZuiYx66w\nzfESqZ4/GFaf61HhlSkjDvfhF3p1awDmdhoviDgQWQKBgQDwwVf7kGaNh9Oape5/\nNNAG9B+bIN/pOC0sTmnivSaOUluQR+EJekxTPU+xHCNyMlCvUWs1+yTFwk8kbhnX\nBP98IBRoWOPvqifsnmEDpscr8739LvQrMW3XQCmRELLm2rVvEo7qJduZQi6T/J56\n7vjuE8p36/bRZuFhWS9hGqhFzQKBgQDMf7HqCdtpGjDmP3GGTV1A5wHxQCuv1pN7\nJBv/u2ygW3XJl9oTyytvn4pKc5xM0AtW2FQ8gG8Yw3TxdCgT0434V53UxOdiSCNY\nDFJez1PuLDXHPC65EVZoXMWAt2NZKifr4scVNoTlKPs87gEnGv9d2Z2QBSsxDGtl\nrg5EgfW1qwKBgQDKS+u9+gvyCJuJarwILzxNW3vjQbBjq0xp2kmmuAFZvWIqzfsN\nl7Hij7YSv+4Y2qZpaiSH60tu0GLn3Yvg3NZAWkRLmcWNcJCzhjFGfDEHgXu27mlE\nkfgV0lgbCMkKqeOiPRnRLZZkJPQ2bSJNcdfBVOff9GokcioXPnVNRrT2UQKBgDxI\nPDMIetRNszJ8a0Oy1JWIQ2tRhk9MSqdXKqXFIy1WKK+ngtKo5oH+Hq75y45dGaqd\nFJ/NIHLFU1jF6/aEO2qEsXMCJE81gq223CU0qsIf6C52EDPf53/WMSZTaQbkxWXk\nsNkQ/DXtUbpRUqerbrHEr4y/6U6JIbOUjoIlaUAHAoGBAI9hZg5IIKGgDiyeE5JM\nGyjyrTbBOvQsCg2sDlRUvkf3+ZteemckUI7jzFC+Yolh+sjBGJcoE7eyCDNSrq+o\nQXSORGi2Ebqyvq6rp3gCafTpWpBpSRWzs46Y+jXlZfTzna4F+pCXkvEimVI6tc5v\n80YT7CARaj8iWS7HAae2QKDM\n-----END PRIVATE KEY-----\n",
+  "client_email": "milo-vision-service-972@milo-vision.iam.gserviceaccount.com",
+  "client_id": "116969791386132460904",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/milo-vision-service-972%40milo-vision.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
